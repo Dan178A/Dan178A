@@ -6,7 +6,7 @@
 
 Caracas, Venezuela · Remote, hours overlapping the Americas
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-my--resume--landing-0B7A4B?style=flat-square&logo=vercel&logoColor=white)](https://my-resume-landing.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-my--resume--landing-0B7A4B?style=flat-square&logo=vercel&logoColor=white)](httpsdanielsilvarojas.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-daniel--alejandro--silva--rojas-0B7A4B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-alejandro-silva-rojas/)
 [![Email](https://img.shields.io/badge/Email-dsrglrm%40gmail.com-0B7A4B?style=flat-square&logo=maildotru&logoColor=white)](mailto:dsrglrm@gmail.com)
 
