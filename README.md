@@ -2,7 +2,9 @@
 
 # Daniel Silva
 
-**Software &amp; systems engineer — industrial IoT, real-time telemetry and offline-first systems**
+**Senior Backend &amp; Real-Time Systems Engineer** · TypeScript/Node · Python · Rust
+
+Industrial IoT, real-time telemetry and offline-first systems
 
 Caracas, Venezuela · Remote, hours overlapping the Americas
 
@@ -133,7 +135,7 @@ verified reviews.
 
 | Repository | What it is |
 | :-- | :-- |
-| **[System_Stabilitation_Interpolation](https://github.com/Dan178A/System_Stabilitation_Interpolation)** | Video stabilization for mobile devices using motion meshes and interpolation, with algorithm weights predicted by a neural network. Undergraduate thesis — 20/20 with a Publication Mention. |
+| **[System_Stabilization_Interpolation](https://github.com/Dan178A/System_Stabilization_Interpolation)** | Video stabilization for mobile devices using motion meshes and interpolation, with algorithm weights predicted by a neural network. Undergraduate thesis — 20/20 with a Publication Mention. |
 | **[FlowNet_Video_Stabilization](https://github.com/Dan178A/FlowNet_Video_Stabilization)** | Global camera-motion estimation distilled from a PWC-Net, QP-smoothed camera path, multi-scale photometric refinement. |
 | **[extract_rif](https://github.com/Dan178A/extract_rif)** | FastAPI microservice turning Venezuelan RIF tax documents into structured JSON, with a dual-engine PaddleOCR pipeline and a fail-safe response contract. |
 | **[RealtimeVoiceAssistant](https://github.com/Dan178A/RealtimeVoiceAssistant)** | Conversational voice assistant with streaming transcription and synthesis; the latency-critical audio path is written in Rust. |
