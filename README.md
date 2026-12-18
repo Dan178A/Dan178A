@@ -2,7 +2,7 @@
 
 # Daniel Silva
 
-**Senior Backend &amp; Real-Time Systems Engineer** · TypeScript/Node · Python · Rust
+**Senior Backend & AI Systems Engineer** · Python · Rust · TypeScript
 
 Industrial IoT, real-time telemetry and offline-first systems
 
